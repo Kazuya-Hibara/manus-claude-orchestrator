@@ -95,7 +95,7 @@
 - Title: `3分で始める`
 - Code block:
   ```
-  npx skills add kazu171/manus-claude-orchestrator
+  npx skills add Kazuya-Hibara/manus-claude-orchestrator
   ```
 - Steps:
   1. `Install` — 上のコマンドを実行
@@ -124,7 +124,7 @@
 
 **Text elements:**
 - Headline: `試してみよう`
-- CTA 1: `GitHub でコードを見る` → github.com/kazu171/manus-claude-orchestrator
+- CTA 1: `GitHub でコードを見る` → github.com/Kazuya-Hibara/manus-claude-orchestrator
 - CTA 2: `Star the repo` (星アイコン付き)
 - CTA 3: `Manus を始める` → manus.im/invitation/LM102IK4RRBDDY
 - Footer: `@cc_teacher_sns | Link in bio`
@@ -163,7 +163,7 @@ Safety Guards で Git を保護。
 セッション後に自動改善する Improvement Loop 搭載。
 
 導入は 1 コマンド:
-npx skills add kazu171/manus-claude-orchestrator
+npx skills add Kazuya-Hibara/manus-claude-orchestrator
 
 GitHub リポジトリは bio のリンクから。
 Manus 未登録の方は招待リンクもあります。

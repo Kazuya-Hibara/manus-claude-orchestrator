@@ -1,5 +1,7 @@
 # Manus Claude Orchestrator
 
+_Status: an early cross-harness experiment (Manus × Claude Code), shared as-is._
+
 > The first skill to connect [Manus Desktop](https://manus.im/invitation/LM102IK4RRBDDY) and [Claude Code](https://claude.ai/code).
 > Turn Manus into a CEO that drives your coding sessions.
 
@@ -31,10 +33,10 @@ Without this skill, Manus types into Claude Code blindly. With it, Manus follows
 
 ```bash
 # Option 1: npx skills (recommended)
-npx skills add kazu171/manus-claude-orchestrator
+npx skills add Kazuya-Hibara/manus-claude-orchestrator
 
 # Option 2: Manual
-git clone https://github.com/kazu171/manus-claude-orchestrator.git ~/.agents/skills/manus-orchestrator
+git clone https://github.com/Kazuya-Hibara/manus-claude-orchestrator.git ~/.agents/skills/manus-orchestrator
 ```
 
 ## Quick Start (5 min)
@@ -133,4 +135,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-Built by [@kazu171](https://github.com/kazuya-hibara) | [Get Manus Desktop](https://manus.im/invitation/LM102IK4RRBDDY)
+Built by [@Kazuya-Hibara](https://github.com/Kazuya-Hibara) | [Get Manus Desktop](https://manus.im/invitation/LM102IK4RRBDDY)

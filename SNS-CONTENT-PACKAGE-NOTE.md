@@ -112,7 +112,7 @@ Claude Code 側の承認ダイアログは無効化（Bypass モード）する�
 **Step 1：インストール**
 
 ```bash
-npx skills add kazu171/manus-claude-orchestrator
+npx skills add Kazuya-Hibara/manus-claude-orchestrator
 ```
 
 **Step 2：Manus に指示書を設定**
@@ -131,8 +131,8 @@ Manus Desktop × Claude Code のオーケストレーションは、「AI が AI
 
 この Skill はオープンソースで公開しています。Star、Issue、PR、すべて歓迎します。
 
-- **GitHub**: https://github.com/kazu171/manus-claude-orchestrator
-- **インストール**: `npx skills add kazu171/manus-claude-orchestrator`
+- **GitHub**: https://github.com/Kazuya-Hibara/manus-claude-orchestrator
+- **インストール**: `npx skills add Kazuya-Hibara/manus-claude-orchestrator`
 - **Manus Desktop**: https://manus.im/invitation/LM102IK4RRBDDY
 
 これは v1 です。一緒に育てていきましょう。

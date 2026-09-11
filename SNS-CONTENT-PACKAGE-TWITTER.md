@@ -11,7 +11,7 @@ Open source. Drop-in skill. No API keys needed.
 
 Manus thinks. Claude codes. This skill is the bridge.
 
-github.com/kazu171/manus-claude-orchestrator
+github.com/Kazuya-Hibara/manus-claude-orchestrator
 
 #ManusDesktop #ClaudeCode #AIAgent #OpenSource 🧵
 
@@ -56,13 +56,13 @@ What the skill gives you:
 ### Tweet 5/7
 Install in one line:
 
-npx skills add kazu171/manus-claude-orchestrator
+npx skills add Kazuya-Hibara/manus-claude-orchestrator
 
 That's it. No config needed to start.
 
 Customize policies later with a simple YAML file.
 
-github.com/kazu171/manus-claude-orchestrator
+github.com/Kazuya-Hibara/manus-claude-orchestrator
 
 ### Tweet 6/7
 New to Manus Desktop?
@@ -83,7 +83,7 @@ Open an issue if something breaks.
 
 This is v1. Let's build it together.
 
-github.com/kazu171/manus-claude-orchestrator
+github.com/Kazuya-Hibara/manus-claude-orchestrator
 
 #ManusDesktop #ClaudeCode #AIAgent #OpenSource
 
